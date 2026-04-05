@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Appointment Manager</title>
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Firebase SDK -->
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+
+    <script>
+        // Firebase config
+        const firebaseConfig = {
+            apiKey: "AIzaSyByzIob1V905khr2zRvoZVt8Fk5qTKZb24",
+            authDomain: "appointment-manager-f1602.firebaseapp.com",
+            projectId: "appointment-manager-f1602",
+            storageBucket: "appointment-manager-f1602.firebasestorage.app",
+            messagingSenderId: "254004602017",
+            appId: "1:254004602017:web:958f1a2d1c7584c373bce0",
+            measurementId: "G-DNT4MDSZ1F"
+        };
+
+
+        // Initialize Firebase
+        firebase.initializeApp(firebaseConfig);
+    </script>
+
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Appointment Manager</h1>
+
+        <div class="card">
+            <h2>Add Customer</h2>
+            <form id="customerForm">
+                <input type="text" id="name" placeholder="Name" required>
+                <input type="text" id="phone" placeholder="Phone" required>
+                <button type="submit">Add Customer</button>
+            </form>
+        </div>
+
+        <div class="card">
+            <h2>Customers</h2>
+            <ul id="customerList" class="customer-list"></ul>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
